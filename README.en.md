@@ -4,6 +4,7 @@
 
 [![License](https://img.shields.io/badge/License-Apache_2.0-blue)](LICENSE)
 ![Domain](https://img.shields.io/badge/Domain-CS_Research-informational)
+![Domain](https://img.shields.io/badge/Domain-Robotics-informational)
 ![Qoder](https://img.shields.io/badge/Qoder-supported-7B61FF)
 ![Claude Code](https://img.shields.io/badge/Claude_Code-supported-D97757)
 ![Codex](https://img.shields.io/badge/Codex-supported-10A37F)
@@ -11,7 +12,7 @@
 
 A collection of skills that guide how coding agents work. Each skill lives in its own directory and can be installed independently.
 
-These skills are intended for general computing research workflows, such as running experiments on local machines or GPU servers, training models, replacing methods, and organizing experiment records and results.
+These skills are intended for general computing and robotics research workflows, such as running experiments on local machines or GPU servers, training models, replacing methods, and organizing experiment records and results.
 
 This README is available in English and Chinese. The skill instructions and reference files are currently written in Chinese.
 
