@@ -20,7 +20,7 @@ PYTHONPATH=<isolated-runtime> python3 "${SKILL_DIR}/scripts/svg_to_pptx.py" <pro
 - **图片登记。** SVG 引用到的每个文件都要在 `design_spec.md` §VIII 里有一行，写明 Acquire Via、Status、Crop Policy。`no-crop` 的图片至少要有一处 `align != none`、`mode == meet` 且没有 clip 的摆放。
 - **文字溢出。** 门禁用 `text_measure.measure_text` 量行宽，这是带余量的 DrawingML 估算器，按字数目测会低估 10–20%。用 `scripts/wrap_svg_text.py` 折行，保证每行宽度不超过 `容器右边界 - 文字 x`。
 - **相邻 text 兄弟节点。** 同一个顶层 `<g>` 里连续的 `<text>`，若 x 相同、样式相同、基线间距在 0.9–2.05 倍字号之间、合计 12 个字符以上，会报警告。合并成一个 `<text>`，用 `<tspan x="…" dy="…">` 分行。
-- **字号。** 只有 `spec_lock.md` typography 里声明的字号能通过，越界字号会在锚点比对里报出来。
+- **字号。** 本 skill 不规定字体和字号，由 ppt-master 自行选择；项目内部若已声明 typography，门禁仍按它做一致性比对。
 - **边界。** 每个组都要有 `data-pptx-bounds` 并能包住内容，溢出阈值是 5%。
 
 ## 原生图表标记
